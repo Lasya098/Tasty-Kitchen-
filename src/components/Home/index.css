@@ -1,0 +1,37 @@
+
+.restaurant-section {
+  padding: 50px;
+  margin-top: 80px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.top-section select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.restaurant-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+@media screen and (max-width:768px) {
+  .restaurant-section {
+    padding: 20px;
+  }
+
+  .top-section {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+}

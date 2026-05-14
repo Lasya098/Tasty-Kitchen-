@@ -1,0 +1,65 @@
+
+.orders-container {
+  padding: 40px;
+  margin-top: 100px;
+}
+.empty-orders {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.empty-orders img {
+  width: 200px;
+}
+
+.empty-orders h2 {
+  margin-top: 20px;
+}
+
+.empty-orders p {
+  margin-top: 10px;
+  color: gray;
+}
+
+.order-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.order-card img {
+  width: 180px;
+  border-radius: 10px;
+}
+
+.order-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.remove-btn {
+  width: 120px;
+  padding: 10px;
+  border: none;
+  background: red;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media screen and (max-width:768px) {
+  .order-card {
+    flex-direction: column;
+  }
+
+  .order-card img {
+    width: 100%;
+  }
+}

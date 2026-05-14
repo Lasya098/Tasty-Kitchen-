@@ -1,0 +1,32 @@
+.details-page {
+  padding: 40px;
+}
+
+.details-page img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.details-content {
+  margin-top: 30px;
+}
+
+.details-content h1 {
+  margin-bottom: 15px;
+}
+
+.details-content h3 {
+  margin-top: 10px;
+}
+
+.details-content button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: red;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}

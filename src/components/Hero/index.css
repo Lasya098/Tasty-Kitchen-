@@ -1,0 +1,39 @@
+.hero {
+  height: 70vh;
+  background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.overlay input {
+  width: 50%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+}
+
+@media screen and (max-width:768px) {
+  .overlay h1 {
+    font-size: 35px;
+    text-align: center;
+  }
+
+  .overlay input {
+    width: 90%;
+  }
+}
